@@ -3,6 +3,7 @@ package com.inhatc.demo.answer;
 import java.time.LocalDateTime;
 
 import com.inhatc.demo.question.Question;
+import com.inhatc.demo.user.User;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -28,4 +29,9 @@ public class Answer {
 	
 	@ManyToOne
 	private Question question;
+	
+	@ManyToOne
+	private User author;
+	
+	private LocalDateTime modifyDate;
 }
